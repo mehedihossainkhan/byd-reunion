@@ -403,6 +403,7 @@ label {
   color: #fff;
   margin-bottom: 30px;
   font-weight: 400;
+  text-transform: uppercase;
 }
 
 .hero-btn-wrap {
@@ -530,6 +531,273 @@ label {
   position: absolute;
   bottom: -150px;
   left: 0;
+}
+
+.certification-section {
+  padding: 128px 0 45px;
+  background-color: rgb(243, 243, 243);
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+}
+.certification-section .certification-gradiant-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 114px;
+  width: 100%;
+  background: linear-gradient(180deg, rgb(220, 221, 224), rgba(255, 255, 255, 0.13));
+  z-index: -1;
+}
+
+.certification-title-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 25px;
+}
+.certification-title-wrap h3 {
+  font-size: 22px;
+  line-height: 1.5;
+  color: #22272A;
+  margin-bottom: 5px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.certification-title-wrap img {
+  display: block;
+  max-width: 356px;
+}
+
+.certification-logo-wrap {
+  display: flex;
+  gap: 46px;
+  align-items: center;
+  padding-bottom: 400px;
+}
+
+.certification-text-wrap {
+  display: flex;
+  gap: 46px;
+}
+.certification-text-wrap .certification-text {
+  min-width: 200px;
+  text-align: center;
+}
+.certification-text-wrap .certification-text p {
+  font-size: 14px;
+  line-height: 1.2;
+  color: rgb(54, 60, 66);
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+.quelques-section {
+  background-color: rgb(243, 243, 243);
+  padding-top: 73px;
+  padding-bottom: 99px;
+}
+
+.quelques-title {
+  text-align: center;
+}
+.quelques-title h2 {
+  font-size: 44px;
+  line-height: 1.2;
+  color: rgb(34, 39, 42);
+  margin-bottom: 36px;
+  font-weight: 700;
+}
+
+.quelques-layout {
+  display: flex;
+  gap: 50px;
+  background: #fff;
+  border: 1px solid rgb(219, 219, 219);
+  padding: 30px 50px;
+}
+.quelques-layout .quelques-item {
+  flex: 1;
+}
+.quelques-layout .quelques-item .quelques-item-title {
+  text-align: center;
+  border-bottom: 2px solid rgb(183, 35, 35);
+  width: 100%;
+  padding-bottom: 17.5px;
+}
+.quelques-layout .quelques-item .quelques-item-title h4 {
+  font-size: 18px;
+  line-height: 1.5;
+  color: rgb(122, 124, 128);
+  font-weight: 400;
+  margin: 0;
+}
+.quelques-layout .quelques-item .quelques-item-body {
+  text-align: center;
+  padding-top: 17.5px;
+}
+.quelques-layout .quelques-item .quelques-item-body p {
+  font-size: 28px;
+  line-height: 1.1;
+  color: rgb(34, 39, 42);
+  font-weight: 600;
+}
+
+.testimonial-section {
+  padding-top: 71px;
+  padding-bottom: 111px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.testimonial-title {
+  text-align: center;
+}
+.testimonial-title h3 {
+  font-size: 44px;
+  line-height: 1.2;
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+}
+
+.slider-container {
+  display: flex;
+  gap: 31px;
+}
+.slider-container .slider-item {
+  max-width: 400px;
+  width: 100%;
+  flex: 1;
+  background-color: rgb(34, 39, 42);
+  padding: 40px 33px;
+  height: 100%;
+}
+.slider-container .slider-item .slider-quote span {
+  font-size: 50px;
+  color: rgb(183, 35, 35);
+}
+.slider-container .slider-item .slider-title h4 {
+  font-size: 20px;
+  line-height: 1.5;
+  color: rgb(243, 243, 243);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.slider-container .slider-item .slider-body p {
+  font-size: 18px;
+  line-height: 1.2;
+  color: rgb(255, 255, 255);
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+.contact-us-section {
+  padding-top: 100px;
+  padding-bottom: 341px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.contact-form-layout {
+  background-color: rgba(255, 255, 255, 0.54);
+  padding: 52px 103px 98px;
+}
+
+.contact-title h2 {
+  font-size: 44px;
+  line-height: 1.2;
+  color: rgb(34, 39, 42);
+  font-weight: 700;
+}
+
+.contact-sub p {
+  font-size: 20px;
+  line-height: 1.5;
+  color: rgb(54, 60, 66);
+  font-weight: 400;
+}
+
+.input-wrap {
+  width: 100%;
+  display: flex;
+  gap: 34px;
+  margin-bottom: 26px;
+}
+.input-wrap .contact-checkbox {
+  display: flex;
+  width: 100%;
+  gap: 22px;
+  padding: 19px 32px;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 28px;
+}
+.input-wrap .contact-checkbox label {
+  font-size: 20px;
+  line-height: 1.5;
+  color: rgb(34, 39, 42);
+  font-weight: 600;
+}
+.input-wrap .contact-checkbox input[type=checkbox] {
+  width: 20px;
+}
+.input-wrap input[type=text] {
+  width: 100%;
+  padding: 15px 32px;
+  border: none;
+}
+.input-wrap input[type=text]::placeholder {
+  font-size: 20px;
+  line-height: 1.5;
+  color: rgb(34, 39, 42);
+  font-weight: 400;
+}
+.input-wrap textarea {
+  width: 100%;
+  padding: 15px 32px;
+  border: none;
+  min-height: 120px;
+}
+.input-wrap textarea::placeholder {
+  font-size: 20px;
+  line-height: 1.5;
+  color: rgb(34, 39, 42);
+  font-weight: 400;
+}
+
+.input-wrap-2 {
+  display: flex;
+  width: 100%;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.input-wrap-2 input {
+  width: 17px;
+}
+.input-wrap-2 label {
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgb(0, 0, 0);
+  font-weight: 400;
+}
+
+.contact-btn-wrap {
+  margin-top: 27px;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 14.5px;
+  padding: 15px 37px;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 28px;
+  background-color: rgb(34, 39, 42);
+  color: #fff;
 }
 
 /*# sourceMappingURL=main.css.map */

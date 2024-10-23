@@ -313,7 +313,7 @@
 ## Slider With Thumbs
 
 ```js
-	// Slider With Thumbs
+	// Slider With Thumbsee
 	if (jQuery(".testimonial-slider-2 .swiper-container").length > 0) {
 		let testimonialThumbs2 = new Swiper('.testimonial-thumbs-2', {
 			loop: true,

@@ -30,6 +30,7 @@
     color: #fff;
     margin-bottom: 30px;
     font-weight: 400;
+    text-transform: uppercase;
   }
 }
 .hero-btn-wrap{
@@ -167,4 +168,273 @@
     bottom: -150px;
     left: 0;
   }
+}
+
+.certification-section{
+  padding: 128px 0  45px;
+  background-color: rgba(243, 243, 243, 1);
+  background-size:cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+  .certification-gradiant-bottom{
+    position: absolute;
+    bottom:0;
+    left: 0;
+    height: 114px;
+    width: 100%;
+    background: linear-gradient(180deg, rgba(220, 221, 224, 1), rgba(255, 255, 255, 0.13));
+    z-index: -1;
+
+  }
+}
+.certification-title-wrap{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 25px;
+  h3{
+    font-size: 22px;
+    line-height: 1.5;
+    color: #22272A;
+    margin-bottom: 5px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+  }
+  img{
+    display: block;
+    max-width: 356px;
+  }
+}
+
+.certification-logo-wrap{
+  display: flex;
+  gap: 46px;
+  align-items: center;
+  padding-bottom: 400px;
+
+}
+.certification-text-wrap{
+  display: flex;
+  gap: 46px;
+  .certification-text{
+    min-width: 200px;
+    text-align: center;
+    p{
+      font-size: 14px;
+      line-height: 1.2;
+      color:rgba(54, 60, 66, 1);
+      margin-bottom: 5px;
+      font-weight: 400;
+
+    }
+  }
+}
+.quelques-section{
+  background-color: rgba(243, 243, 243, 1);
+  padding-top: 73px;
+  padding-bottom: 99px;
+}
+.quelques-title{
+  text-align: center;
+  h2{
+    font-size: 44px;
+    line-height: 1.2;
+    color: rgba(34, 39, 42, 1);
+    margin-bottom: 36px;
+    font-weight: 700;
+  }
+}
+.quelques-layout{
+display: flex;
+  gap: 50px;
+  background: #fff;
+  border: 1px solid rgba(219, 219, 219, 1);
+  padding: 30px 50px;
+  .quelques-item{
+    flex: 1;
+
+    .quelques-item-title{
+      text-align: center;
+      border-bottom: 2px solid  rgba(183, 35, 35, 1);
+      width: 100%;
+      padding-bottom: 17.5px;
+      h4{
+        font-size: 18px;
+        line-height: 1.5;
+        color: rgba(122, 124, 128, 1);
+        font-weight: 400;
+        margin: 0;
+      }
+    }
+    .quelques-item-body{
+      text-align: center;
+      padding-top: 17.5px;
+      p{
+        font-size: 28px;
+        line-height: 1.1;
+        color:rgba(34, 39, 42, 1);
+        font-weight: 600;
+      }
+    }
+  }
+
+}
+.testimonial-section{
+  padding-top: 71px;
+  padding-bottom: 111px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.testimonial-title{
+  text-align: center;
+  h3{
+    font-size: 44px;
+    line-height: 1.2;
+    color:rgba(255, 255, 255, 1);
+    font-weight: 700;
+  }
+}
+.slider-container{
+  display: flex;
+  gap: 31px;
+  .slider-item{
+    max-width: 400px;
+    width: 100%;
+    flex: 1;
+    background-color: rgba(34, 39, 42, 1);
+    padding: 40px 33px;
+    height:100%;
+    .slider-quote{
+      span{
+        font-size: 50px;
+        color: rgba(183, 35, 35, 1);
+      }
+    }
+    .slider-title{
+      h4{
+        font-size: 20px;
+        line-height: 1.5;
+        color:rgba(243, 243, 243, 1);
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+    }
+    .slider-body{
+      p{
+        font-size: 18px;
+        line-height: 1.2;
+        color:rgba(255, 255, 255, 1);
+        font-weight: 400;
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+.contact-us-section{
+  padding-top: 100px;
+  padding-bottom: 341px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+
+}
+.contact-form-layout{
+  background-color: rgba(255, 255, 255, 0.54);
+  padding: 52px 103px 98px;
+}
+.contact-title{
+  h2{
+    font-size: 44px;
+    line-height: 1.2;
+    color:rgba(34, 39, 42, 1);
+    font-weight: 700;
+  }
+}
+.contact-sub{
+  p{
+    font-size: 20px;
+    line-height: 1.5;
+    color:rgba(54, 60, 66, 1);
+    font-weight: 400;
+  }
+}
+.input-wrap{
+  width: 100%;
+  display: flex;
+  gap: 34px;
+  margin-bottom: 26px;
+
+  .contact-checkbox{
+    display: flex;
+    width: 100%;
+    gap: 22px;
+    padding: 19px 32px;
+    background-color: rgba(255, 255, 255, .4);
+    border-radius: 28px;
+    label{
+      font-size: 20px;
+      line-height: 1.5;
+      color:rgba(34, 39, 42, 1);
+      font-weight: 600;
+    }
+    input[type=checkbox]{
+        width: 20px;
+    }
+  }
+  input[type=text]{
+    width: 100%;
+    padding: 15px 32px;
+    border: none;
+    &::placeholder{
+      font-size: 20px;
+      line-height: 1.5;
+      color:rgba(34, 39, 42, 1);
+      font-weight: 400;
+    }
+  }
+  textarea{
+    width: 100%;
+    padding: 15px 32px;
+    border: none;
+    min-height: 120px;
+    &::placeholder{
+      font-size: 20px;
+      line-height: 1.5;
+      color:rgba(34, 39, 42, 1);
+      font-weight: 400;
+    }
+  }
+}
+.input-wrap-2{
+  display: flex;
+  width: 100%;
+  gap: 16px;
+  margin-bottom: 14px;
+  input{
+    width: 17px;
+  }
+  label{
+    font-size: 14px;
+    line-height: 1.5;
+    color:rgba(0, 0, 0, 1);
+    font-weight: 400;
+  }
+}
+.contact-btn-wrap{
+  margin-top: 27px;
+}
+.contact-btn{
+  display: inline-flex;
+  align-items: center;
+  gap: 14.5px;
+  padding: 15px 37px;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 28px;
+  background-color: rgba(34, 39, 42, 1);
+  color: #fff;
 }
