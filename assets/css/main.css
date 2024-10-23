@@ -374,4 +374,162 @@ label {
   --bs-gutter-x: 30px;
 }
 
+.header-area {
+  position: absolute;
+  width: 100%;
+  top: 19px;
+  left: 0;
+  z-index: 999;
+}
+
+.hero-section {
+  padding: 230px 0 280px;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.hero-title h1 {
+  font-size: 64px;
+  line-height: 1.2;
+  color: #fff;
+  margin-bottom: 2px;
+  font-weight: bold;
+}
+
+.hero-sub p {
+  font-size: 40px;
+  line-height: 1.2;
+  color: #fff;
+  margin-bottom: 30px;
+  font-weight: 400;
+}
+
+.hero-btn-wrap {
+  display: flex;
+  gap: 21px;
+}
+
+.hero-btn a {
+  display: inline-flex;
+  align-items: center;
+  gap: 14.5px;
+  padding: 15px 37px;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 28px;
+}
+
+.btn-white a {
+  color: #22272A;
+  background: #fff;
+}
+
+.btn-black a {
+  color: #fff;
+  background: #22272A;
+}
+
+.reunion-section {
+  background: #F3F3F3;
+  padding-top: 26px;
+}
+
+.reunion-title h3 {
+  font-size: 28px;
+  line-height: 1.5;
+  color: #22272A;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.reunion-body p {
+  font-size: 20px;
+  line-height: 1.3;
+  color: #363C42;
+}
+
+.advantage-section {
+  padding-top: 92px;
+  padding-bottom: 103px;
+  padding-left: 100px;
+  position: relative;
+}
+.advantage-section .advantage-thumb-wrap {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 500px;
+}
+
+.advantage-title h3 {
+  font-size: 44px;
+  line-height: 1.2;
+  color: #22272A;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.advantage-item-layout {
+  padding-top: 44px;
+  padding-bottom: 30px;
+}
+
+.advantage-item {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  border-bottom: 1px solid #D9D9D9;
+  padding: 15px 0;
+}
+.advantage-item:last-child {
+  border-bottom: none;
+}
+.advantage-item .advantage-icon {
+  width: 70px;
+}
+.advantage-item .advantage-icon img {
+  width: 100%;
+}
+.advantage-item .advantage-item-title h4 {
+  font-size: 22px;
+  line-height: 1.2;
+  color: #22272A;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.advantage-item .advantage-item-body p {
+  font-size: 16px;
+  line-height: 1.2;
+  color: #7A7C80;
+  font-weight: 400;
+}
+
+.advantage-body-text p {
+  font-size: 20px;
+  line-height: 1.3;
+  color: #363C42;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.advantage-thumb-comb {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  text-align: right;
+  height: 100%;
+}
+.advantage-thumb-comb .thumb-top {
+  width: 310px;
+  height: 100%;
+}
+.advantage-thumb-comb .thumb-btm {
+  position: absolute;
+  bottom: -150px;
+  left: 0;
+}
+
 /*# sourceMappingURL=main.css.map */
